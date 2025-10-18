@@ -4,7 +4,7 @@ import numpy as np  #  type: ignore
 import matplotlib.pyplot as plt  #  type: ignore
 import pandas as pd  #  type: ignore
 
-from sklearn.metrics import mean_squared_error, mean_absolute_error
+from sklearn.metrics import mean_squared_error, mean_absolute_error # type: ignore
 from statsmodels.tsa.stattools import acf, pacf  #  type: ignore
 from statsmodels.graphics.tsaplots import plot_acf, plot_pacf  #  type: ignore
 
@@ -208,6 +208,4 @@ def make_yt_true_scaled(df, scaler):
 def remove_trend_and_cycle(df, yt_true_name="yt_true"):
     df[yt_true_name + "_d1d12"] = df[yt_true_name].diff(1).diff(12)
     return df
-
-
 
